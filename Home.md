@@ -1,0 +1,19 @@
+## Welcome to the _'template_server'_ wiki!
+### Overview
+
+Template server it's an initial project made that allow you to save time being more productive at business rules. It carries some configurations like database, docker, ESlint, Jest and more.
+
+
+### Summary
+
+* Naming variables
+* Filling some files
+* Typing configurations
+* Installed packages
+* Database structure
+* Ensure authentication and rate limiters
+* Notifications schema
+* Other configurations
+
+
+Hope you find it useful.
