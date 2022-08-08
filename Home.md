@@ -6,7 +6,7 @@ Template server it's an initial project made that allow you to save time being m
 
 ### Summary
 
-* Naming variables
+* [Naming variables](https://github.com/Alex-Paris/template_server/wiki/Naming-variables)
 * Filling some files
 * Typing configurations
 * Installed packages
