@@ -4,6 +4,7 @@ Folders and files as services, controllers and routes followed some instructions
 
 ### _`Services`_
 Services can only have one single operation, a single service in API. This must have the name of a group followed by the name of the service. E.g.: "AuthenticateSessionService". Their folders must follow the same, a folder for the group (e.g.: "session") and inside a folder for the especified service (e.g.: "authenticate"). So the path to reach "AuthenticateSessionService.ts" is "services/session/authenticate/AuthenticateSessionService.ts".
+
 Inside each folder we carrie two files besides the service: "AuthenticateSessionService.spec.ts" and "AuthenticateSessionError.ts", where this last one is used to fill _AppErrors_ and their codes.
 
 ### _`Controllers`_
